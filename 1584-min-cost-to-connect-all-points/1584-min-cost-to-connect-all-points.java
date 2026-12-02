@@ -1,5 +1,3 @@
-import java.util.PriorityQueue;
-
 class Solution {
     public int minCostConnectPoints(int[][] points) {
         int n = points.length;
@@ -25,7 +23,7 @@ class Solution {
     
             int x1 = points[currNode][0];
             int y1 = points[currNode][1];   
-            
+
             for (int nextNode = 0; nextNode < n; nextNode++) {
                 if (!visited[nextNode]) {
                     int dist = Math.abs(x1 - points[nextNode][0]) + Math.abs(y1 - points[nextNode][1]);
